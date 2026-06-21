@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ithetha Padam</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="start-screen">
+        <h1>Ithetha Padam</h1>
+        <p>Ready to guess the movie?</p>
+        <div id="difficulty-select">
+            <button class="difficulty-btn selected" data-difficulty="easy">Easy</button>
+            <button class="difficulty-btn" data-difficulty="hard">Hard</button>
+        </div>
+        <button id="start-game-btn">Start Game</button>
+    </div>
+
+    <div id="game-container" class="hidden">
+        <h1>Ithetha Padam</h1>
+        <div id="meme-display">
+            <img id="status-image" src="assets/images/start.jpg" alt="Game Status Meme">
+        </div>
+        <p id="hint-text"></p>
+        <p id="extra-hints" class="hidden"></p>
+        <div id="word-display"></div>
+        <p id="mistakes-count">Mistakes: 0 / 6</p>
+        <div id="keyboard"></div>
+        <button id="reset-btn" style="display: none;">Play Next</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
